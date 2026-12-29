@@ -216,7 +216,15 @@ header,main,footer{position:relative;z-index:2}
  .card-body{padding:20px}
  .actions a{flex:1;text-align:center}
  .journey{grid-template-columns:1fr;gap:26px}
- .shell-out{font-size:.82rem;padding:16px}
+ .shell{border-radius:16px}
+ .shell-head{padding:12px 14px;font-size:.75rem}
+ .shell-head span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .shell-out{font-size:.82rem;padding:16px;min-height:150px;max-height:260px;line-height:1.75;overflow-wrap:anywhere}
+ .shell-form{padding:12px 14px;gap:8px}
+ .shell-form span{font-size:.82rem;white-space:nowrap}
+ .shell-form input{font-size:16px;min-width:0}
+ .chips{gap:8px}
+ .chips button{padding:10px 16px;font-size:.85rem}
  .contact{padding:34px 20px}
  .contact h2{font-size:1.7rem}
  .faq summary{padding:18px;font-size:.88rem}
@@ -370,7 +378,7 @@ header,main,footer{position:relative;z-index:2}
 <div class="shell reveal">
 <div class="shell-head"><i></i><i></i><i></i><span>saulo@portfolio: ~/perfil</span></div>
 <div class="shell-out" id="shellOut" aria-live="polite"></div>
-<form class="shell-form" id="shellForm"><span>saulo@sys:~$</span><input id="shellInput" autocomplete="off" spellcheck="false" placeholder="digite um comando… (ajuda)" aria-label="Comando do terminal"></form>
+<form class="shell-form" id="shellForm"><span>saulo@sys:~$</span><input id="shellInput" autocomplete="off" spellcheck="false" placeholder="digite ajuda…" aria-label="Comando do terminal"></form>
 </div>
 <div class="chips">
 <button data-cmd="ajuda">ajuda</button><button data-cmd="sobre">sobre</button><button data-cmd="projetos">projetos</button>
