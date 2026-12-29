@@ -190,6 +190,39 @@ header,main,footer{position:relative;z-index:2}
 @media(min-width:1040px){.journey{grid-template-columns:repeat(5,1fr)}.step{padding:26px 18px}}
 @media print{header,.marquee,.filters,#toTop,.palette,#spotlight{display:none!important}body{background:#fff;color:#111}section{padding:24px 0}.card,.cell,.step{break-inside:avoid}}
 .btn.primary,.actions a.main,#toTop{background:linear-gradient(92deg,var(--teal),var(--cyan))}
+
+/* ===== celular ===== */
+@media(max-width:640px){
+ .wrap{padding:0 18px}
+ nav{padding:12px 0;flex-wrap:nowrap}
+ .links,.cmd-btn{display:none}
+ .status{font-size:.72rem;white-space:nowrap}
+ .hero{padding-block:36px 32px;gap:34px}
+ .kicker{font-size:.78rem;line-height:1.7}
+ h1{font-size:3.4rem}
+ .typing{font-size:.85rem;white-space:normal!important;overflow-wrap:anywhere;min-height:3.2em}
+ .lead{font-size:1rem}
+ .btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+ .btn{text-align:center;padding:14px 10px;font-size:.8rem}
+ .btn.primary{grid-column:1/-1}
+ .term{transform:none}
+ .term-body{font-size:.8rem;padding:18px;overflow-wrap:anywhere}
+ section{padding:52px 0}
+ h2{font-size:1.9rem}
+ .filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;-webkit-overflow-scrolling:touch}
+ .filters button{white-space:nowrap}
+ .grid{grid-template-columns:1fr;gap:18px}
+ .thumb{height:170px}
+ .card-body{padding:20px}
+ .actions a{flex:1;text-align:center}
+ .journey{grid-template-columns:1fr;gap:26px}
+ .shell-out{font-size:.82rem;padding:16px}
+ .contact{padding:34px 20px}
+ .contact h2{font-size:1.7rem}
+ .faq summary{padding:18px;font-size:.88rem}
+ .faq p{padding:0 18px 18px}
+ #toTop{width:44px;height:44px;right:14px;bottom:14px}
+}
 </style>
 </head>
 <body>
